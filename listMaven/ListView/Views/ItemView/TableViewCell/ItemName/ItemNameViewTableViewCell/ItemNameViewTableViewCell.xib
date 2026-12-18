@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="67" id="KGk-i7-Jjw" customClass="ItemNameViewTableViewCell" customModule="listMaven" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="67"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="67"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SrC-NJ-4LT">
+                        <rect key="frame" x="7.6666666666666679" y="12" width="30.000000000000004" height="36"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="30" id="GVm-za-5A6"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" image="squircleUnfilledWhite"/>
+                        <connections>
+                            <action selector="checkmarkButtonTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="S2X-a5-jbG"/>
+                        </connections>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="If the name gets super long then what happens" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="py2-gV-Yb4">
+                        <rect key="frame" x="37.666666666666671" y="10" width="232.33333333333331" height="42"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="18"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7T2-UC-m2f" customClass="MavenButton" customModule="listMaven" customModuleProvider="target">
+                        <rect key="frame" x="270" y="10" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="40" id="KST-w5-wK8"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="9" minY="9" maxX="9" maxY="9"/>
+                        <state key="normal" image="closeBlueGray"/>
+                        <connections>
+                            <action selector="closedButtonTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="bfq-rK-FD9"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="py2-gV-Yb4" firstAttribute="leading" secondItem="SrC-NJ-4LT" secondAttribute="trailing" id="5Mz-pZ-Ur8"/>
+                    <constraint firstItem="py2-gV-Yb4" firstAttribute="top" secondItem="SrC-NJ-4LT" secondAttribute="top" constant="-2" id="Fh9-nB-II4"/>
+                    <constraint firstItem="7T2-UC-m2f" firstAttribute="centerY" secondItem="SrC-NJ-4LT" secondAttribute="centerY" id="PBv-Pq-PeN"/>
+                    <constraint firstItem="7T2-UC-m2f" firstAttribute="width" secondItem="7T2-UC-m2f" secondAttribute="height" multiplier="1:1" id="afd-qa-1G1"/>
+                    <constraint firstAttribute="trailing" secondItem="7T2-UC-m2f" secondAttribute="trailing" constant="10" id="flx-i7-qUf"/>
+                    <constraint firstItem="SrC-NJ-4LT" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="7.5" id="it5-r3-ZHx"/>
+                    <constraint firstItem="7T2-UC-m2f" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="mKB-d1-hVo"/>
+                    <constraint firstAttribute="bottom" secondItem="py2-gV-Yb4" secondAttribute="bottom" constant="15" id="p2k-O7-hkX"/>
+                    <constraint firstItem="7T2-UC-m2f" firstAttribute="leading" secondItem="py2-gV-Yb4" secondAttribute="trailing" id="zOP-6F-Jds"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="checkmarkButton" destination="SrC-NJ-4LT" id="ozb-fL-Dek"/>
+                <outlet property="closeButton" destination="7T2-UC-m2f" id="HJu-kQ-nio"/>
+                <outlet property="itemNameLabel" destination="py2-gV-Yb4" id="5xI-Xh-AQM"/>
+            </connections>
+            <point key="canvasLocation" x="138.93129770992365" y="28.52112676056338"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="closeBlueGray" width="31.333333969116211" height="31.666666030883789"/>
+        <image name="squircleUnfilledWhite" width="17" height="17"/>
+    </resources>
+</document>

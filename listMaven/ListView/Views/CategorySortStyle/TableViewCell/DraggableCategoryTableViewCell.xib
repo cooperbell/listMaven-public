@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Medium.ttf">
+            <string>Lato-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="DraggableCategoryTableViewCell" customModule="listMaven" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RiJ-L2-oYF">
+                        <rect key="frame" x="71" y="13" width="35.5" height="18"/>
+                        <fontDescription key="fontDescription" name="Lato-Medium" family="Lato" pointSize="15"/>
+                        <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="handleDarkGray" translatesAutoresizingMaskIntoConstraints="NO" id="Gfb-yk-92J">
+                        <rect key="frame" x="259" y="11.5" width="21" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="21" id="KMB-s3-XY2"/>
+                            <constraint firstAttribute="width" secondItem="Gfb-yk-92J" secondAttribute="height" multiplier="1:1" id="njm-HK-ygT"/>
+                        </constraints>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="categoryBakery" translatesAutoresizingMaskIntoConstraints="NO" id="UQb-7Z-bSy">
+                        <rect key="frame" x="40" y="11.5" width="21" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="21" id="fMB-z7-gbv"/>
+                            <constraint firstAttribute="width" secondItem="UQb-7Z-bSy" secondAttribute="height" multiplier="1:1" id="mhx-by-bpQ"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="UQb-7Z-bSy" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="40" id="AK3-Mk-M4D"/>
+                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="RiJ-L2-oYF" secondAttribute="trailing" constant="40" id="E2K-uL-XYZ"/>
+                    <constraint firstAttribute="trailing" secondItem="Gfb-yk-92J" secondAttribute="trailing" constant="40" id="FNy-za-hha"/>
+                    <constraint firstItem="RiJ-L2-oYF" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="HQu-c1-lan"/>
+                    <constraint firstItem="Gfb-yk-92J" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="RiJ-L2-oYF" secondAttribute="trailing" constant="20" id="Yv7-pE-bgI"/>
+                    <constraint firstItem="Gfb-yk-92J" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="eyd-lx-hbW"/>
+                    <constraint firstItem="RiJ-L2-oYF" firstAttribute="leading" secondItem="UQb-7Z-bSy" secondAttribute="trailing" constant="10" id="lDW-0a-cSH"/>
+                    <constraint firstItem="UQb-7Z-bSy" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="xpP-sY-JB6"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="categoryImageView" destination="UQb-7Z-bSy" id="ozZ-hy-auq"/>
+                <outlet property="handleImageView" destination="Gfb-yk-92J" id="QBz-c6-dDc"/>
+                <outlet property="titleLabel" destination="RiJ-L2-oYF" id="qPl-rP-9hw"/>
+            </connections>
+            <point key="canvasLocation" x="-26.086956521739133" y="153.34821428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="categoryBakery" width="127.5" height="127.5"/>
+        <image name="handleDarkGray" width="24" height="24"/>
+    </resources>
+</document>

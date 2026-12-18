@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-SemiBold.ttf">
+            <string>Lato-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="InlineTableViewHeaderCell" customModule="listMaven" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="To4-8x-iqJ">
+                        <rect key="frame" x="45" y="27" width="33" height="17"/>
+                        <fontDescription key="fontDescription" name="Lato-SemiBold" family="Lato" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tqd-Ob-cDu">
+                        <rect key="frame" x="270" y="15.5" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="40" id="Ja6-6w-hCS"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
+                        <state key="normal" image="plusOffWhite"/>
+                        <connections>
+                            <action selector="supportingButtonTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Tu6-MO-d76"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="To4-8x-iqJ" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="45" id="Bc5-yg-Z4G"/>
+                    <constraint firstItem="tqd-Ob-cDu" firstAttribute="width" secondItem="tqd-Ob-cDu" secondAttribute="height" multiplier="1:1" id="CfE-Kt-zk8"/>
+                    <constraint firstAttribute="trailing" secondItem="tqd-Ob-cDu" secondAttribute="trailing" constant="10" id="Jqy-1t-OOn"/>
+                    <constraint firstItem="tqd-Ob-cDu" firstAttribute="centerY" secondItem="To4-8x-iqJ" secondAttribute="centerY" id="SHX-nq-xJB"/>
+                    <constraint firstAttribute="bottom" secondItem="To4-8x-iqJ" secondAttribute="bottom" id="Yqn-la-0B4"/>
+                    <constraint firstItem="tqd-Ob-cDu" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="To4-8x-iqJ" secondAttribute="trailing" constant="15" id="xzD-En-o1t"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="supportingButton" destination="tqd-Ob-cDu" id="fkl-MQ-At4"/>
+                <outlet property="supportingButtonTrailingConstraint" destination="Jqy-1t-OOn" id="PJe-9t-em5"/>
+                <outlet property="titleLabel" destination="To4-8x-iqJ" id="03Y-Ot-fGd"/>
+                <outlet property="titleLabelLeadingConstraint" destination="Bc5-yg-Z4G" id="lX7-pM-LtH"/>
+            </connections>
+            <point key="canvasLocation" x="139" y="154"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="plusOffWhite" width="17" height="17"/>
+    </resources>
+</document>

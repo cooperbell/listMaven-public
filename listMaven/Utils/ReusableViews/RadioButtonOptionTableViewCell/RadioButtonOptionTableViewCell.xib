@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Medium.ttf">
+            <string>Lato-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="RadioButtonOptionTableViewCell" customModule="listMaven" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lIu-1U-jpq">
+                        <rect key="frame" x="25" y="11" width="22" height="22"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qi1-xQ-N2N">
+                                <rect key="frame" x="6" y="6" width="10" height="10"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="10" id="VQe-fs-gbb"/>
+                                    <constraint firstAttribute="width" secondItem="qi1-xQ-N2N" secondAttribute="height" multiplier="1:1" id="cIG-Qi-urh"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                        <constraints>
+                            <constraint firstAttribute="width" secondItem="lIu-1U-jpq" secondAttribute="height" multiplier="1:1" id="eF3-eJ-88M"/>
+                            <constraint firstAttribute="width" constant="22" id="nUk-qd-5Hv"/>
+                            <constraint firstItem="qi1-xQ-N2N" firstAttribute="centerX" secondItem="lIu-1U-jpq" secondAttribute="centerX" id="oTN-HT-6lE"/>
+                            <constraint firstItem="qi1-xQ-N2N" firstAttribute="centerY" secondItem="lIu-1U-jpq" secondAttribute="centerY" id="wE3-rW-DPJ"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="56u-xv-dFR">
+                        <rect key="frame" x="67" y="13" width="35.5" height="18"/>
+                        <fontDescription key="fontDescription" name="Lato-Medium" family="Lato" pointSize="15"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="56u-xv-dFR" firstAttribute="leading" secondItem="lIu-1U-jpq" secondAttribute="trailing" constant="20" id="BKp-v4-8Wy"/>
+                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="56u-xv-dFR" secondAttribute="trailing" constant="15" id="Bvy-nq-jUh"/>
+                    <constraint firstItem="56u-xv-dFR" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="Y2V-VF-EMw"/>
+                    <constraint firstItem="lIu-1U-jpq" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="Yud-U9-kab"/>
+                    <constraint firstItem="lIu-1U-jpq" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="zag-T8-l8o"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="optionNameLabel" destination="56u-xv-dFR" id="ZoJ-B8-Mfy"/>
+                <outlet property="radioButtonBorderView" destination="lIu-1U-jpq" id="g9O-MC-1pp"/>
+                <outlet property="radioButtonFillerView" destination="qi1-xQ-N2N" id="quD-tc-b2F"/>
+                <outlet property="radioButtonFillerViewWdithConstraint" destination="VQe-fs-gbb" id="S7P-ih-B4o"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="153.34821428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803921568627" green="0.33725490196078434" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

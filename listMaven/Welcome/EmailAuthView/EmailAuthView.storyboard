@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Email Auth View Controller-->
+        <scene sceneID="5fk-2Q-gdy">
+            <objects>
+                <viewController storyboardIdentifier="EmailAuthView" id="Ota-Sk-kI3" customClass="EmailAuthViewController" customModule="listMaven" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="4rM-6B-i3Y">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6bK-HI-UfG" customClass="MavenButton" customModule="listMaven" customModuleProvider="target">
+                                <rect key="frame" x="20" y="54" width="44" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="6bK-HI-UfG" secondAttribute="height" multiplier="1:1" id="RUv-du-qem"/>
+                                    <constraint firstAttribute="width" constant="44" id="d0v-QU-iZY"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
+                                <state key="normal" image="closeBlueGray"/>
+                                <connections>
+                                    <action selector="closeButtonTapped:" destination="Ota-Sk-kI3" eventType="touchUpInside" id="oAB-Ir-Len"/>
+                                </connections>
+                            </button>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="123-9L-a1i">
+                                <rect key="frame" x="0.0" y="118" width="414" height="778"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wIl-xw-iT1"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="123-9L-a1i" firstAttribute="leading" secondItem="wIl-xw-iT1" secondAttribute="leading" id="1UU-Cq-K89"/>
+                            <constraint firstItem="6bK-HI-UfG" firstAttribute="top" secondItem="wIl-xw-iT1" secondAttribute="top" constant="10" id="Q7R-dF-zK5"/>
+                            <constraint firstItem="6bK-HI-UfG" firstAttribute="leading" secondItem="wIl-xw-iT1" secondAttribute="leading" constant="20" id="b2P-u6-WLy"/>
+                            <constraint firstItem="123-9L-a1i" firstAttribute="top" secondItem="6bK-HI-UfG" secondAttribute="bottom" constant="20" id="e14-cv-DOn"/>
+                            <constraint firstAttribute="bottom" secondItem="123-9L-a1i" secondAttribute="bottom" id="hl2-V9-8wl"/>
+                            <constraint firstItem="wIl-xw-iT1" firstAttribute="trailing" secondItem="123-9L-a1i" secondAttribute="trailing" id="x8d-ck-6Pv"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="closeButton" destination="6bK-HI-UfG" id="LoY-Qj-iWO"/>
+                        <outlet property="tableView" destination="123-9L-a1i" id="f4b-F2-Dng"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="EDs-qJ-MVr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="231.8840579710145" y="142.63392857142856"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="closeBlueGray" width="31.333333969116211" height="31.666666030883789"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

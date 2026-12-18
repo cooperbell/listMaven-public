@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Lato-Medium.ttf">
+            <string>Lato-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="ProfileNameTableViewCell" customModule="listMaven" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="62"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="62"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vt8-pz-zWN">
+                        <rect key="frame" x="30" y="6" width="260" height="50"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bVD-Br-JJE">
+                                <rect key="frame" x="20" y="16.5" width="45" height="17"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="45" id="Xzf-zu-uo9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Lato-Medium" family="Lato" pointSize="14"/>
+                                <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Name" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="87c-DK-tJd">
+                                <rect key="frame" x="198" y="5" width="42" height="40"/>
+                                <fontDescription key="fontDescription" name="Lato-Medium" family="Lato" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="words" returnKeyType="done" textContentType="name"/>
+                            </textField>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KMC-4M-Tpe">
+                                <rect key="frame" x="0.0" y="49" width="260" height="1"/>
+                                <color key="backgroundColor" systemColor="systemGray5Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="OhN-4Q-W7m"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="KMC-4M-Tpe" secondAttribute="bottom" id="2wZ-6w-HMa"/>
+                            <constraint firstItem="87c-DK-tJd" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="bVD-Br-JJE" secondAttribute="trailing" constant="30" id="38d-bc-cda"/>
+                            <constraint firstItem="KMC-4M-Tpe" firstAttribute="leading" secondItem="vt8-pz-zWN" secondAttribute="leading" id="9DU-TQ-nAy"/>
+                            <constraint firstItem="bVD-Br-JJE" firstAttribute="leading" secondItem="vt8-pz-zWN" secondAttribute="leading" constant="20" id="Flk-BD-f0x"/>
+                            <constraint firstItem="87c-DK-tJd" firstAttribute="top" secondItem="vt8-pz-zWN" secondAttribute="top" constant="5" id="HcH-Jx-fjd"/>
+                            <constraint firstAttribute="trailing" secondItem="KMC-4M-Tpe" secondAttribute="trailing" id="J7g-4E-Nt2"/>
+                            <constraint firstItem="bVD-Br-JJE" firstAttribute="centerY" secondItem="vt8-pz-zWN" secondAttribute="centerY" id="awW-um-HQX"/>
+                            <constraint firstAttribute="bottom" secondItem="87c-DK-tJd" secondAttribute="bottom" constant="5" id="e1X-9R-fCm"/>
+                            <constraint firstAttribute="trailing" secondItem="87c-DK-tJd" secondAttribute="trailing" constant="20" id="llp-cV-jlR"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="vt8-pz-zWN" secondAttribute="bottom" constant="6" id="XbP-AJ-S2e"/>
+                    <constraint firstItem="vt8-pz-zWN" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="pzL-lD-tBf"/>
+                    <constraint firstItem="vt8-pz-zWN" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="30" id="rvU-zc-MnQ"/>
+                    <constraint firstAttribute="trailing" secondItem="vt8-pz-zWN" secondAttribute="trailing" constant="30" id="tqh-fd-AGq"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="bottomSeparatorView" destination="KMC-4M-Tpe" id="zoe-2f-vNJ"/>
+                <outlet property="cellBackgroundView" destination="vt8-pz-zWN" id="ARQ-PW-97C"/>
+                <outlet property="cellBackgroundViewBottomConstraint" destination="XbP-AJ-S2e" id="BBX-lD-UfK"/>
+                <outlet property="cellBackgroundViewTopConstraint" destination="pzL-lD-tBf" id="hnL-73-Uk5"/>
+                <outlet property="nameTextField" destination="87c-DK-tJd" id="xfb-a2-EEd"/>
+                <outlet property="titleLabel" destination="bVD-Br-JJE" id="CsP-EI-kw1"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="140.625"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray5Color">
+            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

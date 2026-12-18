@@ -1,0 +1,34 @@
+[
+    {
+        "date": "Jan 19, 2020",
+        "notes": "- Switching to a tab bar format \n- Items can now have notes and a quantity \n- Other bug fixes and UI/UX improvements"
+    },
+    {
+        "date": "Dec 20, 2020",
+        "notes": "- Drag and drop support for lists, list items, categories \n- Sorting options for list items \n- Sorting options for a list's categories"
+    },
+    {
+        "date": "Nov 28, 2020",
+        "notes": "- You can now rename existing items \n- A redesign of the add new item view \n- A smoother way to make a new list"
+    },
+    {
+        "date": "Nov 13, 2020",
+        "notes": "You can now rename existing categories. \nPlus, a redesign of the manage item categories page to complement it. \nSee your categories in Settings -> Manage Item Categories"
+    },
+    {
+        "date": "Oct 15, 2020",
+        "notes": "Polishing up app for 1.0 release. Check out our website! listmavenapp.com"
+    },
+    {
+        "date": "Sep 27, 2020",
+        "notes": "New home page design! Other small bug fixes."
+    },
+    {
+        "date": "Sep 23, 2020",
+        "notes": "Some rad UI updates. The custom-made action sheets now look much better."
+    },
+    {
+        "date": "Sep 22, 2020",
+        "notes": "You can now add categories to your items! Very exciting. Your productivity will soar. Create a new category through Settings -> Manage Item Categories or by swiping left on any item, clicking the edit icon, and clicking the category there."
+    }
+]
